@@ -66,7 +66,7 @@ version_history/        # historial de cambios
 ## 👩‍💻 Autora
 
 **Estela Oviedo Cortez** — Desarrolladora Full Stack en formación.
-[LinkedIn](https://www.linkedin.com/in/estela-oviedo-cortez-796303228) · [GitHub](https://github.com/Rumenco1221)
+[LinkedIn](https://www.linkedin.com/in/estela-oviedo-cortez-796303228) · [GitHub](https://github.com/estela-oviedo-data)
 
 ## 📄 Licencia
 
